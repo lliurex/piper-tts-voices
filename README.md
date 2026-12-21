@@ -2,7 +2,7 @@
 
 Debian packages for Piper TTS voices. The reference catalog is
 [huggingface.co/rhasspy/piper-voices](https://huggingface.co/rhasspy/piper-voices);
-the files for all eight voices are mirrored at
+the files for all ten voices are mirrored at
 [huggingface.co/mijuanlo/piper-voices](https://huggingface.co/mijuanlo/piper-voices)
 with the same path layout.
 
@@ -32,7 +32,9 @@ md5), `VOICE_LICENSES.md`, and this README.
 | `es` | `jammy/es`, `noble/es` | piper-tts-voices-es | es_ES-sharvard-medium | es_ES | medium | 2 |
 | `fr` | `jammy/fr`, `noble/fr` | piper-tts-voices-fr | fr_FR-siwis-medium | fr_FR | medium | 1 |
 | `it` | `jammy/it`, `noble/it` | piper-tts-voices-it | it_IT-paola-medium | it_IT | medium | 1 |
+| `ro` | `jammy/ro`, `noble/ro` | piper-tts-voices-ro | ro_RO-mihai-medium | ro_RO | medium | 1 |
 | `ru` | `jammy/ru`, `noble/ru` | piper-tts-voices-ru | ru_RU-denis-medium | ru_RU | medium | 1 |
+| `uk` | `jammy/uk`, `noble/uk` | piper-tts-voices-uk | uk_UA-mykyta-high | uk_UA | high | 1 |
 
 The files are installed in `/usr/share/piper-voices` (the flat directory
 used by piper-tts-server), and each voice's `MODEL_CARD` is installed in
@@ -45,7 +47,7 @@ language: the `voice` parameter from `piper-tts-client --voice NAME`,
 `spd-say -y NAME`, and `SET_SYNTHESIS_VOICE` used by applications such as
 Firefox. The installed names (the model's `name` field) are:
 
-    kareem, upc_pau (alias `pau`), thorsten, lessac, sharvard, siwis, paola, denis
+    kareem, upc_pau (alias `pau`), thorsten, lessac, sharvard, siwis, paola, mihai, denis, mykyta
 
     spd-say -y thorsten "Hello"   # German voice
     spd-say -L                    # list available voices
@@ -88,7 +90,7 @@ directory.
 
     sudo dpkg -i ../piper-tts-voices-*_all.deb
 
-If the apt repository includes `piper-tts-server`, it recommends the eight
+If the apt repository includes `piper-tts-server`, it recommends the ten
 voice packages (`sudo apt install piper-tts-server` installs all of them);
 with `--no-install-recommends`, none are installed.
 
