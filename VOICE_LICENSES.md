@@ -18,7 +18,9 @@ in the `MODEL_CARD` installed at
 | es_ES-sharvard-medium | CC-BY-3.0 - https://creativecommons.org/licenses/by/3.0/ | Vincent Aubanel, Maria Luisa Garcia Lecumberri, Martin Cooke |
 | fr_FR-siwis-medium | CC-BY-4.0 - https://creativecommons.org/licenses/by/4.0/ | Junichi Yamagishi, Pierre-Edouard Honnet, Philip Garner, Alexandros Lazaridis |
 | it_IT-paola-medium | CC0-1.0 - https://creativecommons.org/publicdomain/zero/1.0/ | Paola Persico |
+| ro_RO-mihai-medium | CC0-1.0 - https://creativecommons.org/publicdomain/zero/1.0/ | OHF-Voice contributors (voice-datasets) |
 | ru_RU-denis-medium | CC0-1.0 - https://creativecommons.org/publicdomain/zero/1.0/ | OHF-Voice contributors |
+| uk_UA-mykyta-high | Apache-2.0 - https://www.apache.org/licenses/LICENSE-2.0 | Roman Stasyshyn |
 
 `en_US-lessac-medium` is distributed under a research-only license;
 redistribution outside its terms requires prior written consent.
