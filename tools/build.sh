@@ -2,7 +2,7 @@
 set -eu
 
 ROOT=$(cd "$(dirname "$0")/.." && pwd)
-ALL_LANGUAGES="ar ca de en es fr it ru"
+ALL_LANGUAGES="ar ca de en es fr it ro ru uk"
 
 usage() {
     cat <<'EOF'
@@ -12,7 +12,7 @@ Options:
   --jammy          build all jammy/<idioma> branches
   --noble          build all noble/<idioma> branches
   --all            build jammy/<idioma> and noble/<idioma>
-  --lang <idioma>  build only the selected language (ar ca de en es fr it ru)
+  --lang <idioma>  build only the selected language (ar ca de en es fr it ro ru uk)
   -h, --help       show this help
 
 Examples:
