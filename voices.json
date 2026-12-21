@@ -6972,16 +6972,16 @@
         "speaker_id_map": {},
         "files": {
             "ro/ro_RO/mihai/medium/ro_RO-mihai-medium.onnx": {
-                "size_bytes": 63201294,
-                "md5_digest": "45f4253916c93d3d05ad3fe1b07ea4f3"
+                "size_bytes": 63221984,
+                "md5_digest": "0bc450dbffc894f5ed27bc7f61b4e3a2"
             },
             "ro/ro_RO/mihai/medium/ro_RO-mihai-medium.onnx.json": {
-                "size_bytes": 4877,
-                "md5_digest": "f820f8ba65a8646c68792be581b85144"
+                "size_bytes": 6164,
+                "md5_digest": "b5c3c1b7599225760ba8485ea5bb60dc"
             },
             "ro/ro_RO/mihai/medium/MODEL_CARD": {
-                "size_bytes": 278,
-                "md5_digest": "5de8035512c26890cbfe1836f26435b8"
+                "size_bytes": 420,
+                "md5_digest": "007d6effa9dbef0ce2875a096cdd4d1f"
             }
         },
         "aliases": []
