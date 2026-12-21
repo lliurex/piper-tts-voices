@@ -1,0 +1,21 @@
+Source: piper-tts-voices-uk
+Section: sound
+Priority: optional
+Maintainer: M.Angel Juan <m.angel.juan@gmail.com>
+Build-Depends: debhelper-compat (= 13),
+               ca-certificates,
+               curl | wget,
+               python3
+Standards-Version: 4.6.0
+Rules-Requires-Root: no
+
+Package: piper-tts-voices-uk
+Architecture: all
+Depends: ${misc:Depends}
+Suggests: piper-tts-server
+Description: Piper voice uk_UA-mykyta-high (Ukrainian, high)
+ Voice model for Piper TTS: uk_UA-mykyta-high (locale uk_UA, quality
+ high, 1 speaker(s), about 108.9 MB) downloaded from
+ rhasspy/piper-voices.
+ .
+ Installs into /usr/share/piper-voices and is used by piper-tts-server.
